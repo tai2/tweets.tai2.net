@@ -7,6 +7,30 @@
 	"items": [
 		
 			{
+				"id": "http://tai2.micro.blog/2026/11/16/workload-identity-federation-claude-platform.html",
+				
+				"content_html": "<p>Workload Identity Federation - Claude Platform Docs <a href=\"https://platform.claude.com/docs/en/manage-claude/workload-identity-federation\">platform.claude.com/docs/en/m&hellip;</a></p>\n",
+				"content_text": "Workload Identity Federation - Claude Platform Docs [platform.claude.com/docs/en/m...](https://platform.claude.com/docs/en/manage-claude/workload-identity-federation)\n",
+				"date_published": "2026-11-16T08:44:38+09:00",
+				"url": "https://tweets.tai2.net/2026/11/16/workload-identity-federation-claude-platform.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/11/13/automated-security-reviews-in-claude.html",
+				
+				"content_html": "<p>Automated security reviews in Claude Code | Claude Help Center <a href=\"https://support.claude.com/en/articles/11932705-automated-security-reviews-in-claude-code\">support.claude.com/en/articl&hellip;</a></p>\n",
+				"content_text": "Automated security reviews in Claude Code | Claude Help Center [support.claude.com/en/articl...](https://support.claude.com/en/articles/11932705-automated-security-reviews-in-claude-code)\n",
+				"date_published": "2026-11-13T16:58:15+09:00",
+				"url": "https://tweets.tai2.net/2026/11/13/automated-security-reviews-in-claude.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/11/13/lessons-from-building-claude-code.html",
+				
+				"content_html": "<p>Lessons from building Claude Code: How we use skills / claude.dev Blog <a href=\"https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/\">claude.dev/blog/less&hellip;</a></p>\n",
+				"content_text": "Lessons from building Claude Code: How we use skills / claude.dev Blog [claude.dev/blog/less...](https://claude.dev/blog/lessons-from-building-claude-code-how-we-use-skills/)\n",
+				"date_published": "2026-11-13T15:28:37+09:00",
+				"url": "https://tweets.tai2.net/2026/11/13/lessons-from-building-claude-code.html"
+			},
+			{
 				"id": "http://tai2.micro.blog/2026/11/13/how-the-claude-code-team.html",
 				
 				"content_html": "<p>How the Claude Code team does code review / claude.dev Blog <a href=\"https://claude.dev/blog/solving-code-review-at-anthropic/\">claude.dev/blog/solv&hellip;</a></p>\n",
@@ -41,8 +65,8 @@
 			{
 				"id": "http://tai2.micro.blog/2026/11/10/172307.html",
 				
-				"content_html": "<p>あ、そうなんだ!</p>\n<img src=\"uploads/2026/09ebea6f02.png\" alt=\"\">\n",
-				"content_text": "あ、そうなんだ!\n\n<img src=\"uploads/2026/09ebea6f02.png\" alt=\"\">\n",
+				"content_html": "<p>あ、そうなんだ!</p>\n<img src=\"https://cdn.uploads.micro.blog/173347/2026/09ebea6f02.png\" alt=\"\">\n",
+				"content_text": "あ、そうなんだ!\n\n<img src=\"https://cdn.uploads.micro.blog/173347/2026/09ebea6f02.png\" alt=\"\">\n",
 				"date_published": "2026-11-10T17:23:07+09:00",
 				"url": "https://tweets.tai2.net/2026/11/10/172307.html"
 			},
