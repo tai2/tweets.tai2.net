@@ -7,6 +7,22 @@
 	"items": [
 		
 			{
+				"id": "http://tai2.micro.blog/2026/11/28/textknock-knock-padding-backgroundcoloryellow-in.html",
+				
+				"content_html": "<p>えーーー</p>\n<pre tabindex=\"0\"><code>            Text(&quot;Knock, knock!&quot;)\n                .padding()\n                .background(Color.yellow, in: RoundedRectangle(cornerRadius: 8))\n</code></pre><p>これと</p>\n<pre tabindex=\"0\"><code>            Text(&quot;Knock, knock!&quot;)\n                .background(Color.yellow, in: RoundedRectangle(cornerRadius: 8))\n                .padding()\n</code></pre><p>これで見た目変わるの? なんか手続き的で嫌だなあ…。</p>\n",
+				"content_text": "えーーー\n\n```\n            Text(\"Knock, knock!\")\n                .padding()\n                .background(Color.yellow, in: RoundedRectangle(cornerRadius: 8))\n```\n\nこれと\n\n```\n            Text(\"Knock, knock!\")\n                .background(Color.yellow, in: RoundedRectangle(cornerRadius: 8))\n                .padding()\n```\n\nこれで見た目変わるの? なんか手続き的で嫌だなあ…。\n",
+				"date_published": "2026-11-28T12:56:56+09:00",
+				"url": "https://tweets.tai2.net/2026/11/28/textknock-knock-padding-backgroundcoloryellow-in.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/11/27/ai-made-selfhosting-fun-again.html",
+				
+				"content_html": "<p><a href=\"https://janlukas.blog/posts/ai-self-hosting\">AI made self-hosting fun again - Jan-Lukas Else</a></p>\n",
+				"content_text": "[AI made self-hosting fun again - Jan-Lukas Else](https://janlukas.blog/posts/ai-self-hosting)\n",
+				"date_published": "2026-11-27T21:57:38+09:00",
+				"url": "https://tweets.tai2.net/2026/11/27/ai-made-selfhosting-fun-again.html"
+			},
+			{
 				"id": "http://tai2.micro.blog/2026/11/27/httpspasswordcomblogupdateonnovsecurityincident.html",
 				
 				"content_html": "<p><a href=\"https://1password.com/blog/update-on-nov-2026-security-incident\">1password.com/blog/upda&hellip;</a></p>\n",
