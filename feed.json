@@ -7,6 +7,38 @@
 	"items": [
 		
 			{
+				"id": "http://tai2.micro.blog/2026/11/29/swift-uiswift.html",
+				
+				"content_html": "<p>Swift UIの「構文」を正確に理解して使うのって、Swift言語のかなり深いとこまで知らないと完璧に理解するのは無理だから、実はけっこうハードル高いと思う。入門者は、なんとなく見様見真似で書くしかないだろうなあ。</p>\n",
+				"content_text": "Swift UIの「構文」を正確に理解して使うのって、Swift言語のかなり深いとこまで知らないと完璧に理解するのは無理だから、実はけっこうハードル高いと思う。入門者は、なんとなく見様見真似で書くしかないだろうなあ。\n",
+				"date_published": "2026-11-29T14:41:13+09:00",
+				"url": "https://tweets.tai2.net/2026/11/29/swift-uiswift.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/11/29/sparks-of-weightspace-programming-llms.html",
+				
+				"content_html": "<p>Sparks of Weight-Space Programming: LLMs can natively read &amp; write neural network weights <a href=\"https://rikiyat.github.io/blog/weight-space-programming/\">rikiyat.github.io/blog/weig&hellip;</a></p>\n",
+				"content_text": "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights [rikiyat.github.io/blog/weig...](https://rikiyat.github.io/blog/weight-space-programming/)\n",
+				"date_published": "2026-11-29T10:13:15+09:00",
+				"url": "https://tweets.tai2.net/2026/11/29/sparks-of-weightspace-programming-llms.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/11/28/company-culture-slack-emoji-headcount.html",
+				
+				"content_html": "<p><a href=\"https://lia.mg/posts/measuring-company-culture-with-slack-emoji/\">Company Culture = Slack Emoji ÷ √Headcount | liamg</a></p>\n",
+				"content_text": "[Company Culture = Slack Emoji ÷ √Headcount | liamg](https://lia.mg/posts/measuring-company-culture-with-slack-emoji/)\n",
+				"date_published": "2026-11-28T21:58:27+09:00",
+				"url": "https://tweets.tai2.net/2026/11/28/company-culture-slack-emoji-headcount.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/11/28/declaring-a-custom-view-apple.html",
+				
+				"content_html": "<p>Declaring a custom view | Apple Developer Documentation <a href=\"https://developer.apple.com/documentation/swiftui/declaring-a-custom-view\">developer.apple.com/documenta&hellip;</a></p>\n",
+				"content_text": "Declaring a custom view | Apple Developer Documentation [developer.apple.com/documenta...](https://developer.apple.com/documentation/swiftui/declaring-a-custom-view)\n",
+				"date_published": "2026-11-28T13:16:41+09:00",
+				"url": "https://tweets.tai2.net/2026/11/28/declaring-a-custom-view-apple.html"
+			},
+			{
 				"id": "http://tai2.micro.blog/2026/11/28/textknock-knock-padding-backgroundcoloryellow-in.html",
 				
 				"content_html": "<p>えーーー</p>\n<pre tabindex=\"0\"><code>            Text(&quot;Knock, knock!&quot;)\n                .padding()\n                .background(Color.yellow, in: RoundedRectangle(cornerRadius: 8))\n</code></pre><p>これと</p>\n<pre tabindex=\"0\"><code>            Text(&quot;Knock, knock!&quot;)\n                .background(Color.yellow, in: RoundedRectangle(cornerRadius: 8))\n                .padding()\n</code></pre><p>これで見た目変わるの? なんか手続き的で嫌だなあ…。</p>\n",
