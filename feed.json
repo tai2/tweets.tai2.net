@@ -7,10 +7,42 @@
 	"items": [
 		
 			{
+				"id": "http://tai2.micro.blog/2026/12/02/every-tech-blog-httpstecheverytventry.html",
+				
+				"content_html": "<p>ソフトウェアファクトリーと信頼 - every Tech Blog <a href=\"https://tech.every.tv/entry/2026/11/28/090000\">tech.every.tv/entry/202&hellip;</a></p>\n",
+				"content_text": "ソフトウェアファクトリーと信頼 - every Tech Blog [tech.every.tv/entry/202...](https://tech.every.tv/entry/2026/11/28/090000)\n",
+				"date_published": "2026-12-02T09:11:29+09:00",
+				"url": "https://tweets.tai2.net/2026/12/02/every-tech-blog-httpstecheverytventry.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/12/02/091109.html",
+				
+				"content_html": "<p>人の注意を中心にソフトウェアファクトリーを作る | Amazon Web Services ブログ <a href=\"https://aws.amazon.com/jp/blogs/news/software-factory-human-attention/\">aws.amazon.com/jp/blogs/&hellip;</a></p>\n",
+				"content_text": "人の注意を中心にソフトウェアファクトリーを作る | Amazon Web Services ブログ [aws.amazon.com/jp/blogs/...](https://aws.amazon.com/jp/blogs/news/software-factory-human-attention/)\n",
+				"date_published": "2026-12-02T09:11:09+09:00",
+				"url": "https://tweets.tai2.net/2026/12/02/091109.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/11/30/strongdm-software-factory-httpsfactorystrongdmai.html",
+				
+				"content_html": "<p>StrongDM Software Factory <a href=\"https://factory.strongdm.ai/\">factory.strongdm.ai</a></p>\n",
+				"content_text": "StrongDM Software Factory [factory.strongdm.ai](https://factory.strongdm.ai/)\n",
+				"date_published": "2026-11-30T07:57:11+09:00",
+				"url": "https://tweets.tai2.net/2026/11/30/strongdm-software-factory-httpsfactorystrongdmai.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/11/30/software-is-dead-dying-or.html",
+				
+				"content_html": "<p><a href=\"https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html\">Software is Dead, Dying, or On Notice — Thoughts, Ruminations, &amp; Pontifications</a></p>\n",
+				"content_text": "[Software is Dead, Dying, or On Notice — Thoughts, Ruminations, & Pontifications](https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html)\n",
+				"date_published": "2026-11-30T07:07:37+09:00",
+				"url": "https://tweets.tai2.net/2026/11/30/software-is-dead-dying-or.html"
+			},
+			{
 				"id": "http://tai2.micro.blog/2026/11/29/swift-uiswift.html",
 				
-				"content_html": "<p>Swift UIの「構文」を正確に理解して使うのって、Swift言語のかなり深いとこまで知らないと完璧に理解するのは無理だから、実はけっこうハードル高いと思う。入門者は、なんとなく見様見真似で書くしかないだろうなあ。</p>\n",
-				"content_text": "Swift UIの「構文」を正確に理解して使うのって、Swift言語のかなり深いとこまで知らないと完璧に理解するのは無理だから、実はけっこうハードル高いと思う。入門者は、なんとなく見様見真似で書くしかないだろうなあ。\n",
+				"content_html": "<p>SwiftUIの「構文」を正確に理解して使うのって、Swift言語のかなり深いとこまで知らないと完璧に理解するのは無理だから、実はけっこうハードル高いと思う。入門者は、なんとなく見様見真似で書くしかないだろうなあ。</p>\n",
+				"content_text": "SwiftUIの「構文」を正確に理解して使うのって、Swift言語のかなり深いとこまで知らないと完璧に理解するのは無理だから、実はけっこうハードル高いと思う。入門者は、なんとなく見様見真似で書くしかないだろうなあ。\n",
 				"date_published": "2026-11-29T14:41:13+09:00",
 				"url": "https://tweets.tai2.net/2026/11/29/swift-uiswift.html"
 			},
