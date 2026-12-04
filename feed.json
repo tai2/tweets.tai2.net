@@ -7,6 +7,38 @@
 	"items": [
 		
 			{
+				"id": "http://tai2.micro.blog/2026/12/04/nsa-urging-rapid-transition-to.html",
+				
+				"content_html": "<p><a href=\"https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\">NSA Urging Rapid Transition to Post-Quantum Cryptography - Schneier on Security</a></p>\n",
+				"content_text": "[NSA Urging Rapid Transition to Post-Quantum Cryptography - Schneier on Security](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)\n",
+				"date_published": "2026-12-04T18:43:31+09:00",
+				"url": "https://tweets.tai2.net/2026/12/04/nsa-urging-rapid-transition-to.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/12/02/174857.html",
+				
+				"content_html": "<p>Knuth: Moratorium <a href=\"https://cs.stanford.edu/~knuth/moratorium.html\">cs.stanford.edu/~knuth/mo&hellip;</a></p>\n",
+				"content_text": "Knuth: Moratorium [cs.stanford.edu/~knuth/mo...](https://cs.stanford.edu/~knuth/moratorium.html)\n",
+				"date_published": "2026-12-02T17:48:57+09:00",
+				"url": "https://tweets.tai2.net/2026/12/02/174857.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/12/02/all-aigenerated-code-should-be.html",
+				
+				"content_html": "<p>All AI-generated code should be Open Source <a href=\"https://jakub.jankiewicz.org/blog/ai-code-open-source/\">jakub.jankiewicz.org/blog/ai-c&hellip;</a></p>\n",
+				"content_text": "All AI-generated code should be Open Source [jakub.jankiewicz.org/blog/ai-c...](https://jakub.jankiewicz.org/blog/ai-code-open-source/)\n",
+				"date_published": "2026-12-02T17:44:00+09:00",
+				"url": "https://tweets.tai2.net/2026/12/02/all-aigenerated-code-should-be.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/12/02/all-code-is-slop-except.html",
+				
+				"content_html": "<p>All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI - YouTube <a href=\"https://www.youtube.com/watch?v=O_zcc6Xl12g&amp;t=10s\">www.youtube.com/watch</a></p>\n",
+				"content_text": "All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI - YouTube [www.youtube.com/watch](https://www.youtube.com/watch?v=O_zcc6Xl12g&t=10s)\n",
+				"date_published": "2026-12-02T09:34:28+09:00",
+				"url": "https://tweets.tai2.net/2026/12/02/all-code-is-slop-except.html"
+			},
+			{
 				"id": "http://tai2.micro.blog/2026/12/02/every-tech-blog-httpstecheverytventry.html",
 				
 				"content_html": "<p>ソフトウェアファクトリーと信頼 - every Tech Blog <a href=\"https://tech.every.tv/entry/2026/11/28/090000\">tech.every.tv/entry/202&hellip;</a></p>\n",
