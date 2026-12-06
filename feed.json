@@ -7,6 +7,30 @@
 	"items": [
 		
 			{
+				"id": "http://tai2.micro.blog/2026/12/06/swiftuireact-native.html",
+				
+				"content_html": "<p>SwiftUIを学ぶについてれ、React Nativeの非標準さが浮き彫りになってくるなあ…</p>\n",
+				"content_text": "SwiftUIを学ぶについてれ、React Nativeの非標準さが浮き彫りになってくるなあ…\n",
+				"date_published": "2026-12-06T17:36:01+09:00",
+				"url": "https://tweets.tai2.net/2026/12/06/swiftuireact-native.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/12/05/swift-uireact-native.html",
+				
+				"content_html": "<p>Swift UIのネイティブコンポーネントの多様性学ぶと、React Nativeは言うてネイティブ体験の多くの部分削ぎ落としてたことがわかってきた</p>\n",
+				"content_text": "Swift UIのネイティブコンポーネントの多様性学ぶと、React Nativeは言うてネイティブ体験の多くの部分削ぎ落としてたことがわかってきた\n",
+				"date_published": "2026-12-05T10:14:51+09:00",
+				"url": "https://tweets.tai2.net/2026/12/05/swift-uireact-native.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/12/05/keypathlanguage-guide.html",
+				
+				"content_html": "<p><a href=\"https://docs.swift.org/latest/documentation/the-swift-programming-language/expressions/#Key-Path-Expression\">Key-Path式</a>…そんなのもあるのか。Language Guideだけだとカバーできてない要素がまだまだたくさんありそうだな。</p>\n",
+				"content_text": "[Key-Path式](https://docs.swift.org/latest/documentation/the-swift-programming-language/expressions/#Key-Path-Expression)…そんなのもあるのか。Language Guideだけだとカバーできてない要素がまだまだたくさんありそうだな。\n\n",
+				"date_published": "2026-12-05T09:55:05+09:00",
+				"url": "https://tweets.tai2.net/2026/12/05/keypathlanguage-guide.html"
+			},
+			{
 				"id": "http://tai2.micro.blog/2026/12/04/nsa-urging-rapid-transition-to.html",
 				
 				"content_html": "<p><a href=\"https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\">NSA Urging Rapid Transition to Post-Quantum Cryptography - Schneier on Security</a></p>\n",
