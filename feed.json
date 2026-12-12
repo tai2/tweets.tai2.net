@@ -7,10 +7,58 @@
 	"items": [
 		
 			{
+				"id": "http://tai2.micro.blog/2026/12/12/132257.html",
+				
+				"content_html": "<p>the lost malloc() - gardenweb <a href=\"https://napcakes.nekoweb.org/posts/malloc/\">napcakes.nekoweb.org/posts/mal&hellip;</a></p>\n",
+				"content_text": "the lost malloc() - gardenweb [napcakes.nekoweb.org/posts/mal...](https://napcakes.nekoweb.org/posts/malloc/)\n",
+				"date_published": "2026-12-12T13:22:57+09:00",
+				"url": "https://tweets.tai2.net/2026/12/12/132257.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/12/12/the-last-human-release-of.html",
+				
+				"content_html": "<p>The Last Human Release of SQLite | HackerNoon <a href=\"https://hackernoon.com/the-last-human-release-of-sqlite\">hackernoon.com/the-last-&hellip;</a></p>\n",
+				"content_text": "The Last Human Release of SQLite | HackerNoon [hackernoon.com/the-last-...](https://hackernoon.com/the-last-human-release-of-sqlite)\n",
+				"date_published": "2026-12-12T13:12:30+09:00",
+				"url": "https://tweets.tai2.net/2026/12/12/the-last-human-release-of.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/12/12/130857.html",
+				
+				"content_html": "<p>テクノロジーの発展で、どんどん混沌とした世界になっていくんだろうなあ。なんか漠然とそんな感じがする。素朴に知を行使していればよかった時代ではなくなって、世界は整理されるどころか、より混迷を極めていく。</p>\n",
+				"content_text": "テクノロジーの発展で、どんどん混沌とした世界になっていくんだろうなあ。なんか漠然とそんな感じがする。素朴に知を行使していればよかった時代ではなくなって、世界は整理されるどころか、より混迷を極めていく。\n",
+				"date_published": "2026-12-12T13:08:57+09:00",
+				"url": "https://tweets.tai2.net/2026/12/12/130857.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/12/07/llm-ui-smells-github.html",
+				
+				"content_html": "<p><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells · GitHub</a></p>\n",
+				"content_text": "[LLM UI Smells · GitHub](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)\n",
+				"date_published": "2026-12-07T13:53:25+09:00",
+				"url": "https://tweets.tai2.net/2026/12/07/llm-ui-smells-github.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/12/06/react.html",
+				
+				"content_html": "<p>Reactのなんと明瞭なことよ (サーバーコンポーネント以来だいぶわかりづらくはなってきてるが、それでもまあ基本概念はわかりやすい)</p>\n",
+				"content_text": "Reactのなんと明瞭なことよ (サーバーコンポーネント以来だいぶわかりづらくはなってきてるが、それでもまあ基本概念はわかりやすい)\n",
+				"date_published": "2026-12-06T18:58:56+09:00",
+				"url": "https://tweets.tai2.net/2026/12/06/react.html"
+			},
+			{
+				"id": "http://tai2.micro.blog/2026/12/06/swiftuidsl.html",
+				
+				"content_html": "<p>SwiftUI、それはお世辞にもまったくわかりやすいとは言えない超巨大内部DSL</p>\n",
+				"content_text": "SwiftUI、それはお世辞にもまったくわかりやすいとは言えない超巨大内部DSL\n",
+				"date_published": "2026-12-06T18:57:51+09:00",
+				"url": "https://tweets.tai2.net/2026/12/06/swiftuidsl.html"
+			},
+			{
 				"id": "http://tai2.micro.blog/2026/12/06/swiftuireact-native.html",
 				
-				"content_html": "<p>SwiftUIを学ぶについてれ、React Nativeの非標準さが浮き彫りになってくるなあ…</p>\n",
-				"content_text": "SwiftUIを学ぶについてれ、React Nativeの非標準さが浮き彫りになってくるなあ…\n",
+				"content_html": "<p>SwiftUIを学ぶにつれて、React Nativeの非標準さが浮き彫りになってくるなあ…</p>\n",
+				"content_text": "SwiftUIを学ぶにつれて、React Nativeの非標準さが浮き彫りになってくるなあ…\n",
 				"date_published": "2026-12-06T17:36:01+09:00",
 				"url": "https://tweets.tai2.net/2026/12/06/swiftuireact-native.html"
 			},
